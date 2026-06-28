@@ -27,7 +27,7 @@
     "url": "https://github.com/MrZillaGold/VK2Discord/issues"
   },
   "dependencies": {
-    "@discordjs/builders": "^1.7.0",
+    "@discordjs/builders": "^1.14.1",
     "discord.js": "^13.17.1",
     "string-replace-async": "^3.0.2",
     "vk-io": "^4.8.3"
